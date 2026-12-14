@@ -1,6 +1,13 @@
 # Changelog
 
+# 0.2.4
+
+- Updated dev container to `devcontainer:6-apps`
+- Use base `base:3.23` as long as GUI is running under Python 3.12
+- Fix Ingres base path in newer HA versions
+
 # 0.2.3
+
 - Opened port `54443` again for WebDAV access
 - Reintroduced `root_path`argument for Ingress
 - Added warning message for calling `mega-sync` too quickly
