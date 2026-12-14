@@ -3,6 +3,7 @@
 # 0.2.4
 
 - Updated dev container to `devcontainer:6-apps`
+- Updated build pipeline
 - Use base `base:3.23` as long as GUI is running under Python 3.12
 - Fix Ingres base path in newer HA versions
 
